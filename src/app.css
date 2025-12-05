@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--bg: #0f0f0f;
+	--fg: #f9f7f4;
+	--brand-primary: #d22f27;
+	--brand-secondary: #f5a623;
+	--brand-accent: #4a8f8f;
+	--surface-1: #1a1a1a;
+	--surface-2: #111111;
+}
+
+:root[data-theme='light'] {
+	--bg: #f8f1e7;
+	--fg: #1b150f;
+	--brand-primary: #b32928; /* brick red */
+	--brand-secondary: #d97b61; /* burnt peach */
+	--brand-accent: #4a8f8f; /* cool contrast */
+	--surface-1: #f2dec6; /* warm neutral panels */
+	--surface-2: #fdf7ee; /* soft base */
+	--surface-border: #d6b48a;
+	color-scheme: light;
+}
+
+body {
+	background: var(--bg);
+	color: var(--fg);
+	font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+a {
+	color: inherit;
+}
+
+:root .bg-brand\.primary {
+	background-color: var(--brand-primary);
+}
+
+:root .bg-brand\.secondary {
+	background-color: var(--brand-secondary);
+}
+
+:root .text-brand\.primary {
+	color: var(--brand-primary);
+}
+
+:root .border-brand\.primary {
+	border-color: var(--brand-primary);
+}
+
+:root .ring-brand\.primary\/50 {
+	--tw-ring-color: color-mix(in srgb, var(--brand-primary) 50%, transparent);
+}
+
+:root .ring-brand\.primary\/60 {
+	--tw-ring-color: color-mix(in srgb, var(--brand-primary) 60%, transparent);
+}
+
+:root .ring-brand\.primary\/70 {
+	--tw-ring-color: color-mix(in srgb, var(--brand-primary) 70%, transparent);
+}
+
+:root .shadow-brand\.primary\/30 {
+	--tw-shadow-color: color-mix(in srgb, var(--brand-primary) 30%, transparent);
+}
+
+:root .shadow-brand\.primary\/40 {
+	--tw-shadow-color: color-mix(in srgb, var(--brand-primary) 40%, transparent);
+}
+
+:root[data-theme='light'] .app-shell {
+	color: var(--fg);
+}
+
+:root[data-theme='light'] .bg-brand\.dark,
+:root[data-theme='light'] .bg-brand\.dark\/60,
+:root[data-theme='light'] .bg-brand\.dark\/80,
+:root[data-theme='light'] .bg-brand\.dark\/95,
+:root[data-theme='light'] .bg-black\/30,
+:root[data-theme='light'] .bg-black\/40 {
+	background-color: var(--surface-1) !important;
+}
+
+:root[data-theme='light'] .bg-white\/5,
+:root[data-theme='light'] .bg-white\/10,
+:root[data-theme='light'] .bg-white\/20 {
+	background-color: var(--surface-2) !important;
+}
+
+:root[data-theme='light'] .bg-white\/90 {
+	background-color: var(--surface-2) !important;
+}
+
+:root[data-theme='light'] .text-white,
+:root[data-theme='light'] .text-brand\.light {
+	color: var(--fg) !important;
+}
+
+:root[data-theme='light'] .text-brand\.light\/60 {
+	color: #5b4b3d !important;
+}
+
+:root[data-theme='light'] .text-brand\.light\/70 {
+	color: #4a3d30 !important;
+}
+
+:root[data-theme='light'] .text-brand\.light\/75,
+:root[data-theme='light'] .text-brand\.light\/80 {
+	color: #352a20 !important;
+}
+
+:root[data-theme='light'] .border-white\/10,
+:root[data-theme='light'] .border-white\/15,
+:root[data-theme='light'] .border-white\/20 {
+	border-color: var(--surface-border) !important;
+}
+
+:root[data-theme='light'] .ring-white\/10,
+:root[data-theme='light'] .ring-white\/15,
+:root[data-theme='light'] .ring-white\/20 {
+	--tw-ring-color: var(--surface-border) !important;
+}
+
+:root[data-theme='light'] input::placeholder {
+	color: #94a3b8;
+}
+
+:root[data-theme='light'] header {
+	background: linear-gradient(180deg, #d97b61 0%, #b32928 100%) !important;
+	border-color: color-mix(in srgb, var(--brand-primary) 45%, #d9a87e) !important;
+}
+
+:root[data-theme='light'] header .text-white,
+:root[data-theme='light'] header .text-brand\.light {
+	color: #fff !important;
+}
+
+:root[data-theme='light'] header .border-white\/10,
+:root[data-theme='light'] header .border-white\/15 {
+	border-color: color-mix(in srgb, var(--brand-primary) 35%, var(--surface-1)) !important;
+}
+
+:root[data-theme='light'] .bg-brand\.primary {
+	background-color: var(--brand-primary) !important;
+}
+
+:root[data-theme='light'] .bg-white\/5,
+:root[data-theme='light'] .bg-white\/10,
+:root[data-theme='light'] .bg-white\/20 {
+	box-shadow: 0 16px 40px -24px rgba(0, 0, 0, 0.22);
+}
+
+:root[data-theme='light'] .bg-brand\.primary\/20 {
+	background-color: color-mix(in srgb, var(--brand-primary) 20%, transparent) !important;
+}
+
+:root[data-theme='light'] .bg-brand\.primary\/90 {
+	background-color: color-mix(in srgb, var(--brand-primary) 90%, transparent) !important;
+}
+
+:root[data-theme='light'] .bg-brand\.secondary {
+	background-color: var(--brand-secondary) !important;
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Placeholder cover 2">
+  <defs>
+    <radialGradient id="g2" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#f5a623"/>
+      <stop offset="70%" stop-color="#d22f27"/>
+      <stop offset="100%" stop-color="#0f0f0f"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="900" fill="#0f0f0f"/>
+  <rect x="90" y="90" width="720" height="720" rx="60" fill="url(#g2)" opacity="0.9"/>
+  <line x1="120" y1="200" x2="780" y2="200" stroke="#f9f7f4" stroke-width="6" stroke-linecap="round" opacity="0.2"/>
+  <line x1="120" y1="700" x2="780" y2="700" stroke="#f9f7f4" stroke-width="6" stroke-linecap="round" opacity="0.2"/>
+  <text x="50%" y="50%" text-anchor="middle" fill="#f9f7f4" font-family="Space Grotesk, Arial" font-size="88" font-weight="700" letter-spacing="2">CARAVAN</text>
+  <text x="50%" y="62%" text-anchor="middle" fill="#f9f7f4" font-family="Inter, Arial" font-size="38" font-weight="500" letter-spacing="4">2022</text>
+</svg>
