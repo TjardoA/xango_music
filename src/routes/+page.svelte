@@ -3,11 +3,6 @@
 	import { newsItems } from '$lib/data/news.js';
 
 	const topReleases = catalog.slice(0, 3);
-	const shows = [
-		{ city: 'Amsterdam', venue: 'Paradiso', date: '12 Apr 2025' },
-		{ city: 'Lisbon', venue: 'MusicBox', date: '20 Apr 2025' },
-		{ city: 'Berlin', venue: 'Gretchen', date: '28 Apr 2025' }
-	];
 
 	/** @type {'news' | 'review'} */
 	let activeNewsTab = 'news';
@@ -22,14 +17,14 @@
 		<div class="relative grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
 			<div class="space-y-6">
 				<p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs uppercase tracking-[0.3em] text-brand.light/70 ring-1 ring-white/10 backdrop-blur">
-					Xango Music · Winkel voor wereldmuziek + distributie (XMD) + magazine (Xangoma)
+					Xango Music · Winkel voor wereldmuziek + distributie (XMD)
 				</p>
 				<h1 class="text-4xl font-display font-semibold leading-tight text-white md:text-5xl lg:text-6xl">
 					Wereldmuziek, jazz, latin en grooves. Kleurpalet blijft, look is modern.
 				</h1>
 				<p class="max-w-2xl text-lg text-brand.light/80">
-					Direct duidelijk: muziekwinkel voor wereldmuziek. Plus: distributietak (XMD) en magazine (Xangoma).
-					Bekijk releases, blader door stijlen of lees nieuws en recensies.
+					Direct duidelijk: muziekwinkel voor wereldmuziek. Plus: distributietak (XMD). Bekijk releases, blader
+					door stijlen of lees nieuws en recensies.
 				</p>
 				<div class="flex flex-wrap gap-3">
 					<a
@@ -39,13 +34,13 @@
 						Catalogus bekijken
 					</a>
 					<a
-						class="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-white/80 hover:text-white transition"
+						class="inline-flex items-center gap-2 rounded-full bg-brand.primary px-5 py-3 text-white font-semibold shadow-lg shadow-brand.primary/30 hover:bg-brand.primary/90 transition"
 						href="/catalog?medium=vinyl"
 					>
 						Vinyl selectie
 					</a>
 					<a
-						class="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-white/80 hover:text-white transition"
+						class="inline-flex items-center gap-2 rounded-full bg-brand.primary px-5 py-3 text-white font-semibold shadow-lg shadow-brand.primary/30 hover:bg-brand.primary/90 transition"
 						href="https://www.facebook.com/XangoMusic"
 						target="_blank"
 						rel="noreferrer"
@@ -54,11 +49,8 @@
 					</a>
 				</div>
 				<div class="flex flex-wrap gap-2">
-					<a class="rounded-full bg-brand.secondary/20 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/10 hover:ring-white/30 transition" href="https://www.xmd.nl" target="_blank" rel="noreferrer">
+					<a class="rounded-full bg-brand.primary px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-brand.primary/30 hover:bg-brand.primary/90 transition" href="https://www.xmd.nl" target="_blank" rel="noreferrer">
 						XMD · Distributie
-					</a>
-					<a class="rounded-full bg-brand.secondary/20 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/10 hover:ring-white/30 transition" href="https://www.xangomagazine.nl" target="_blank" rel="noreferrer">
-						Xangoma · Magazine
 					</a>
 				</div>
 			</div>
@@ -86,21 +78,20 @@
 				<a class="rounded-full bg-brand.primary px-4 py-2 text-sm font-semibold text-white hover:bg-brand.primary/90 transition" href="/catalog">
 					View all records
 				</a>
-				<a class="rounded-full border border-white/15 px-4 py-2 text-sm text-white/80 hover:text-white transition" href="/catalog?medium=vinyl">
+				<a class="rounded-full bg-brand.primary px-4 py-2 text-sm font-semibold text-white shadow-brand.primary/30 hover:bg-brand.primary/90 transition" href="/catalog?medium=vinyl">
 					Vinyl
 				</a>
-				<a class="rounded-full border border-white/15 px-4 py-2 text-sm text-white/80 hover:text-white transition" href="/news">
+				<a class="rounded-full bg-brand.primary px-4 py-2 text-sm font-semibold text-white shadow-brand.primary/30 hover:bg-brand.primary/90 transition" href="/news">
 					News & recensies
 				</a>
 			</div>
 		</div>
-		<div class="rounded-3xl border border-white/10 bg-white/90 px-6 py-5 text-black shadow-lg shadow-black/30">
-			<p class="text-xs uppercase tracking-[0.3em] text-black/60">Tekst in zwart</p>
-			<h3 class="mt-2 text-xl font-semibold">Wat is Xango?</h3>
-			<p class="mt-2 text-sm leading-relaxed">
-				Xango Music is een muziekwinkel voor wereldmuziek met distributie (XMD) en magazine (Xangoma). De site
-				behoudt de kleuren, maar oogt moderner en mobielvriendelijk. Catalogus, nieuws en recensies staan
-				centraal.
+		<div class="rounded-3xl border border-white/10 bg-brand.dark/70 px-6 py-5 text-white shadow-lg shadow-black/30">
+			<p class="text-xs uppercase tracking-[0.3em] text-brand.light/70">Over</p>
+			<h3 class="mt-2 text-xl font-semibold text-white">Wat is Xango?</h3>
+			<p class="mt-2 text-sm leading-relaxed text-brand.light/75">
+				Xango Music is een muziekwinkel voor wereldmuziek met distributie (XMD). De site behoudt de kleuren, maar
+				oogt moderner en mobielvriendelijk. Catalogus, nieuws en recensies staan centraal.
 			</p>
 		</div>
 	</section>
@@ -135,28 +126,6 @@
 						</a>
 					</div>
 				</article>
-			{/each}
-		</div>
-	</section>
-
-	<section id="shows" class="grid gap-8 rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/40 lg:grid-cols-[1fr_1.1fr]">
-		<div class="space-y-3">
-			<p class="text-xs uppercase tracking-[0.3em] text-brand.light/60">Agenda</p>
-			<h2 class="text-2xl font-display text-white">Shows</h2>
-			<p class="text-brand.light/75">Live optredens en instores. Meer data volgen.</p>
-			<a class="inline-flex w-fit items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-sm text-white hover:border-white/40 transition" href="/news">
-				Nieuws & updates
-			</a>
-		</div>
-		<div class="grid gap-3">
-			{#each shows as show}
-				<div class="flex items-center justify-between rounded-2xl bg-white/5 px-4 py-3 ring-1 ring-white/10">
-					<div>
-						<p class="text-white font-semibold">{show.city}</p>
-						<p class="text-sm text-brand.light/60">{show.venue}</p>
-					</div>
-					<p class="text-sm text-brand.light/80">{show.date}</p>
-				</div>
 			{/each}
 		</div>
 	</section>
@@ -225,7 +194,7 @@
 			<div class="h-full w-full rounded-[18px] bg-brand.dark/80 p-6">
 				<h4 class="text-white text-lg font-semibold">Highlights</h4>
 				<ul class="mt-4 space-y-3 text-brand.light/80">
-					<li>• Sticky nav met logo, slogan, zoekfunctie en share-knop.</li>
+					<li>• Sticky nav met logo, slogan en zoekfunctie.</li>
 					<li>• Dropdown “Catalogus” met View all records en Vinyl.</li>
 					<li>• News-tab voor nieuws + recensies, Facebook call-out.</li>
 					<li>• Detail: “memo” heet nu “Tracks” (zie catalog detail pagina).</li>
@@ -238,7 +207,7 @@
 		<div class="space-y-2">
 			<p class="text-xs uppercase tracking-[0.3em] text-brand.light/60">Nieuwsbrief</p>
 			<h3 class="text-2xl font-display text-white">Blijf op de hoogte</h3>
-			<p class="text-brand.light/70">Nieuwe releases, reviews en shows direct in je inbox.</p>
+			<p class="text-brand.light/70">Nieuwe releases en reviews direct in je inbox.</p>
 		</div>
 		<form class="mt-4 flex w-full flex-col gap-3 md:mt-0 md:w-auto md:flex-row">
 			<input

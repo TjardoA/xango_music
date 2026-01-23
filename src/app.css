@@ -111,6 +111,29 @@ a {
 	color: #352a20 !important;
 }
 
+:root[data-theme='light'] .text-white\/80,
+:root[data-theme='light'] .text-white\/70,
+:root[data-theme='light'] .text-white\/60 {
+	color: var(--fg) !important;
+}
+
+:root[data-theme='light'] .text-white\/50 {
+	color: color-mix(in srgb, var(--fg) 75%, transparent) !important;
+}
+
+:root[data-theme='light'] .text-white\/40 {
+	color: color-mix(in srgb, var(--fg) 60%, transparent) !important;
+}
+
+.input-surface {
+	background-color: var(--surface-2) !important;
+	color: var(--fg) !important;
+}
+
+.input-surface::placeholder {
+	color: color-mix(in srgb, var(--fg) 55%, transparent);
+}
+
 :root[data-theme='light'] .border-white\/10,
 :root[data-theme='light'] .border-white\/15,
 :root[data-theme='light'] .border-white\/20 {
