@@ -192,12 +192,12 @@
 		</div>
 		<div class="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-r from-brand.primary/60 via-brand.secondary/70 to-brand.primary/60 p-[1px]">
 			<div class="h-full w-full rounded-[18px] bg-brand.dark/80 p-6">
-				<h4 class="text-white text-lg font-semibold">Highlights</h4>
+				<h4 class="text-white text-lg font-semibold">Wat je kunt doen</h4>
 				<ul class="mt-4 space-y-3 text-brand.light/80">
-					<li>• Sticky nav met logo, slogan en zoekfunctie.</li>
-					<li>• Dropdown “Catalogus” met View all records en Vinyl.</li>
-					<li>• News-tab voor nieuws + recensies, Facebook call-out.</li>
-					<li>• Detail: “memo” heet nu “Tracks” (zie catalog detail pagina).</li>
+					<li>• Blader door catalogus (vinyl, cd, dvd) en open productdetailpagina’s.</li>
+					<li>• Gebruik de zoekbalk en filters om artiest, titel, stijl of land te vinden.</li>
+					<li>• Lees nieuws en recensies via de News-tab.</li>
+					<li>• Voeg items toe aan de winkelmand en ga door naar bestellen.</li>
 				</ul>
 			</div>
 		</div>

@@ -10,6 +10,7 @@
 	--brand-accent: #4a8f8f;
 	--surface-1: #1a1a1a;
 	--surface-2: #111111;
+	--surface-border: #2a2a2a;
 }
 
 :root[data-theme='light'] {
@@ -150,6 +151,10 @@ a {
 	color: #94a3b8;
 }
 
+:root[data-theme='light'] header input::placeholder {
+	color: color-mix(in srgb, var(--fg) 55%, transparent);
+}
+
 :root[data-theme='light'] header {
 	background: linear-gradient(180deg, #d97b61 0%, #b32928 100%) !important;
 	border-color: color-mix(in srgb, var(--brand-primary) 45%, #d9a87e) !important;
@@ -157,12 +162,19 @@ a {
 
 :root[data-theme='light'] header .text-white,
 :root[data-theme='light'] header .text-brand\.light {
-	color: #fff !important;
+	color: var(--fg) !important;
+}
+
+:root[data-theme='light'] .text-white\/90 {
+	color: var(--fg) !important;
 }
 
 :root[data-theme='light'] header .border-white\/10,
-:root[data-theme='light'] header .border-white\/15 {
-	border-color: color-mix(in srgb, var(--brand-primary) 35%, var(--surface-1)) !important;
+:root[data-theme='light'] header .border-white\/15,
+:root[data-theme='light'] header .border-white\/20,
+:root[data-theme='light'] header .border-white\/40,
+:root[data-theme='light'] header .border-white\/60 {
+	border-color: color-mix(in srgb, var(--fg) 70%, transparent) !important;
 }
 
 :root[data-theme='light'] .bg-brand\.primary {
@@ -185,4 +197,21 @@ a {
 
 :root[data-theme='light'] .bg-brand\.secondary {
 	background-color: var(--brand-secondary) !important;
+}
+
+/* Lightweight theme-aware helpers */
+.text-fg {
+	color: var(--fg);
+}
+
+.text-fg-soft {
+	color: color-mix(in srgb, var(--fg) 70%, transparent);
+}
+
+.bg-surface {
+	background-color: var(--surface-2);
+}
+
+.bg-surface-strong {
+	background-color: var(--surface-1);
 }
